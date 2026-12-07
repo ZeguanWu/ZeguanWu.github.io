@@ -14,7 +14,7 @@
 <meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="Open-source software and formal libraries by Zeguan Wu, including QAlgLib, a shared blueprint and Lean 4 library for quantum algorithms." />
+<meta name="description" content="Open-source software and formal libraries by Zeguan Wu, including QAlgLib, a Lean 4 library of quantum algorithms." />
 <link rel="stylesheet" href="jemdoc.css" type="text/css" />
 <title>Zeguan Wu &ndash; Open Source</title>
 </head>
@@ -36,19 +36,19 @@
 <h1>Zeguan Wu &ndash; Open Source</h1>
 </div>
 
-<h2>Research Infrastructure and Formal Libraries</h2>
+<h2>Open-Source Software and Libraries</h2>
 
 <div class="project-card">
-<p class="project-title"><a href="https://zeguanwu.github.io/qalglib/">QAlgLib: A Shared Blueprint and Lean 4 Library for Quantum Algorithms</a></p>
-<p class="project-stats">80 algorithm families &middot; 264 reusable blocks &middot; 144 papers &amp; textbooks &middot; 22,900+ kernel-checked theorems on Mathlib</p>
-<p class="project-desc">An open-source Lean 4 formalization library and interactive dependency graph for quantum algorithms and quantum information, spanning phase estimation, amplitude amplification, block encodings, QSP/QSVT, Hamiltonian simulation, linear-system and differential-equation solvers, quantum walks, query lower bounds, optimization, and measurement-based quantum computation.</p>
-<p class="project-links">[<a href="https://zeguanwu.github.io/qalglib/">Interactive Blueprint</a>] &nbsp; [<a href="https://github.com/ZeguanWu/qalglib">GitHub</a>] &nbsp; [<a href="https://zeguanwu.github.io/qalglib/#/reuse">Reuse with AI</a>]</p>
+<p class="project-title"><a href="https://zeguanwu.github.io/qalglib/">QAlgLib: A Lean 4 Library of Quantum Algorithms</a></p>
+<p class="project-stats">80 algorithm families &middot; 264 shared blocks &middot; 144 papers &amp; textbooks &middot; Lean v4.35.0 &amp; Mathlib v4.35.0</p>
+<p class="project-desc">A Lean 4 library and interactive dependency blueprint for quantum algorithms and quantum information, built as a single Lake package (&sim;2,060 modules) on Lean v4.35.0 and Mathlib v4.35.0.</p>
+<p class="project-links">[<a href="https://zeguanwu.github.io/qalglib/">Interactive Blueprint</a>] &nbsp; [<a href="https://github.com/ZeguanWu/qalglib">GitHub</a>] &nbsp; [<a href="https://zeguanwu.github.io/qalglib/#/reuse">Reuse &amp; Prompt</a>]</p>
 </div>
 
 <ul>
-<li><p><b>Unified dependency blueprint:</b> Decomposes target theorems from 144 canonical papers and textbooks into 264 shared building blocks linked by 659 dependency edges across 10 topic areas, with side-by-side paper-to-Lean audits and recorded source open points.</p></li>
-<li><p><b>Kernel-checked verification:</b> Built as a single Lake project on Lean 4 and Mathlib (&sim;2,060 modules), with statements SHA-256 frozen prior to proof, mandatory non-vacuity witnesses (<tt>Sanity.lean</tt>), and standard Lean axioms (<tt>propext</tt>, <tt>Classical.choice</tt>, <tt>Quot.sound</tt>).</p></li>
-<li><p><b>Reusable foundation for new papers:</b> Provides shared models for circuits, Born-rule measurement, black-box query access, block encodings, density operators, and MBQC patterns, together with a ready-to-use AI agent workflow (<a href="https://github.com/ZeguanWu/qalglib/blob/main/PROMPT.md"><tt>PROMPT.md</tt></a>) for formalizing new quantum papers on top of <tt>QAlgLib</tt>.</p></li>
+<li><p><b>Algorithm families and dependency blueprint:</b> Decomposes target theorems from 144 papers and textbooks across 80 algorithm families into 264 shared building blocks, with step-by-step algorithms, side-by-side paper and Lean statements, and recorded open points in the source texts.</p></li>
+<li><p><b>Package structure and verification:</b> Organized as one Lake project (<tt>QAlgLib</tt>, &sim;2,060 modules) in which each item separates definitions and target propositions (<tt>Statement.lean</tt>), proofs (<tt>Main.lean</tt>), satisfiable hypothesis instances (<tt>Sanity.lean</tt>), and <tt>#print axioms</tt> checks (<tt>Audit.lean</tt>, restricted to <tt>propext</tt>, <tt>Classical.choice</tt>, and <tt>Quot.sound</tt>; three theorems in <tt>MMW</tt> and <tt>BSSDP</tt> take the Golden&ndash;Thompson inequality as an explicit hypothesis).</p></li>
+<li><p><b>Shared models and reuse:</b> Exports finite-dimensional qubit models and theorems across circuits, Born-rule measurement, black-box query complexity, QFT/QPE, amplitude amplification, block-encodings, LCU, qubitization, QSP, QSVT, Trotter and sparse Hamiltonian simulation, density operators and CPTP channels, trace distance, fidelity, diamond norm, Pauli/Clifford stabilizers, MBQC patterns, QLSP, and SDP/MMW, together with an AI-agent prompt (<a href="https://github.com/ZeguanWu/qalglib/blob/main/PROMPT.md"><tt>PROMPT.md</tt></a>) for formalizing new papers on top of <tt>QAlgLib</tt> (Apache-2.0 / CC BY 4.0).</p></li>
 </ul>
 
 </td>
