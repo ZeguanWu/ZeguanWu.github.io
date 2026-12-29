@@ -488,3 +488,17 @@ div.project-card p.project-links {
     margin-bottom: 0;
     font-size: 95%;
 }
+
+div.notice-box {
+    background: #f8fafd;
+    border: 1px solid #dce4ef;
+    border-left: 3px solid #527bbd;
+    padding: 0.65em 1.0em;
+    margin: 0.6em 0 0.2em 0;
+    max-width: 860px;
+}
+
+div.notice-box p {
+    margin: 0;
+    line-height: 1.4;
+}
